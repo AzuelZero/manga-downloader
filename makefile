@@ -457,6 +457,7 @@ grabber: \
 	grabber/spanishseraphicdeviltry \
 	grabber/spyxfamilymanga \
 	grabber/stonescape \
+	grabber/submanhwa \
 	grabber/sundaywebry \
 	grabber/taiyo \
 	grabber/takecomic \
@@ -593,6 +594,9 @@ grabber/mangadot:
 # the site's JSON API; a chapter behind the latest, since the newest may still be settling
 grabber/manhwaweb:
 	go run . https://manhwaweb.com/manhwa/luckyguy_1686059297358 40
+# the series page lists 200 rows at a time; this one is long enough to need the walk
+grabber/submanhwa:
+	go run . https://submanhwa.com/serie/secret-your-mom 60
 grabber/mangalib:
 	go run . https://mangalib.me/ru/manga/206--one-piece 1188
 grabber/mangadenizi:
